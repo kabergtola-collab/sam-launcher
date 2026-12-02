@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Sam Launcher</string>
+    <string name="apps">Apps</string>
+    <string name="settings">Settings</string>
+</resources>
